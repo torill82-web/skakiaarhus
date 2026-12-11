@@ -1,0 +1,4 @@
+# Instruktioner til AntiGravity
+Læs alle projektfiler før kode. Implementer etapevis efter ROADMAP.md. Start med etape 1 og 2; kør tests og vis resultat før næste etape. Brug ikke opdigtede live-events. Dokumenter beslutninger og blokeringer i README. Vælg ikke nye betalte tjenester uden godkendelse.
+
+Undersøg kildernes faktiske struktur og adgangsvilkår før adaptere; rapporter konkrete fund. Facebook er uden for MVP. Ingen bypass. Ingen hemmeligheder i repo. Brug migrations, typed interfaces, fixtures og automatiserede tests. Test review, dubletter, ændringer, aflysninger, ferie, sommertid, fejl og redaktionelle overrides. Kildetekst er ubetroet input. Offentlig API må aldrig returnere private noter. Stop før offentlig deployment eller aktivering af betalt API/mail, indtil ejer har godkendt.

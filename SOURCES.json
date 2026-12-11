@@ -1,0 +1,192 @@
+[
+  {
+    "id": "source-01",
+    "name": "Aarhus Grand Prix",
+    "url": "https://aarhusgrandprix.dk/",
+    "region_hint": "Østjylland",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": true,
+    "notes": ""
+  },
+  {
+    "id": "source-02",
+    "name": "Facebook børneskak",
+    "url": "https://www.facebook.com/profile.php?id=100068046500585",
+    "region_hint": "Østjylland",
+    "enabled": false,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": "Udskudt"
+  },
+  {
+    "id": "source-03",
+    "name": "Dansk Skoleskak",
+    "url": "https://skoleskak.dk/kalender/",
+    "region_hint": "National",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": "Filtrer fysisk spillested"
+  },
+  {
+    "id": "source-04",
+    "name": "DSU",
+    "url": "https://turnering.skak.dk/",
+    "region_hint": "National",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": true,
+    "notes": "Filtrer fysisk spillested"
+  },
+  {
+    "id": "source-05",
+    "name": "Aarhus Skakklub",
+    "url": "https://www.aarhusskak.dk/kalender/",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-06",
+    "name": "Nordre",
+    "url": "https://nordre.dk/Kalender/kalfor2027.htm",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": true,
+    "notes": "Find næste års kalender"
+  },
+  {
+    "id": "source-07",
+    "name": "SK 1968",
+    "url": "https://www.sk1968.dk/kalender",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-08",
+    "name": "Skanderborg Skakklub",
+    "url": "https://skanderborgskakklub.dk/",
+    "region_hint": "Skanderborg",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-09",
+    "name": "VRS",
+    "url": "https://vrsk.dk/skak/calendar/vrs-kalender/",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-10",
+    "name": "Åbyhøj",
+    "url": "https://www.aabyhojskakklub.dk/?page_id=115",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-11",
+    "name": "Silkeborg",
+    "url": "https://www.silkeborgskakklub.dk/index.php/component/content/article/kalender-2026-2027?catid=12",
+    "region_hint": "Silkeborg",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": "Find næste sæsons kalender"
+  },
+  {
+    "id": "source-12",
+    "name": "Randers",
+    "url": "https://randersskak.dk/",
+    "region_hint": "Randers",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-13",
+    "name": "Viby",
+    "url": "https://vibyskakklub.dk/vs/kalender/",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-14",
+    "name": "Café Parasollen",
+    "url": "https://cafe-parasollen.dk/aktiviteter/",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-15",
+    "name": "Dokk1",
+    "url": "https://dokk1.dk/det-sker",
+    "region_hint": "Aarhus",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": "Filtrer skakrelevans"
+  },
+  {
+    "id": "source-16",
+    "name": "Favrskov",
+    "url": "https://hadstenskakklub.dk/",
+    "region_hint": "Hadsten",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-17",
+    "name": "Hornslet Skoleskak",
+    "url": "https://www.hornsletskoleskak.dk/",
+    "region_hint": "Hornslet",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-18",
+    "name": "Skanderborg Skoleskak",
+    "url": "https://skanderborgskakklub.dk/?page_id=24",
+    "region_hint": "Skanderborg",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  },
+  {
+    "id": "source-19",
+    "name": "Hørning",
+    "url": "https://www.hoerningskakklub.dk/",
+    "region_hint": "Hørning",
+    "enabled": true,
+    "verification_status": "unverified",
+    "pilot": false,
+    "notes": ""
+  }
+]
